@@ -1,0 +1,9 @@
+{
+  "name": "TRAST",
+  "short_name": "TRAST",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#029830",
+  "icons": []
+}

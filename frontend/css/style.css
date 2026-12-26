@@ -1,0 +1,4 @@
+:root { --green: #029830; }
+body { font-family: system-ui, sans-serif; margin: 0; }
+main { max-width: 30rem; margin: 4rem auto; padding: 1rem; text-align: center; }
+h1 { color: var(--green); }
